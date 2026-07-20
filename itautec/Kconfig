@@ -1,0 +1,18 @@
+## SPDX-License-Identifier: GPL-2.0-only
+
+if VENDOR_ITAUTEC
+
+choice
+	prompt "Mainboard model"
+
+source "src/mainboard/itautec/*/Kconfig.name"
+
+endchoice
+
+source "src/mainboard/itautec/*/Kconfig"
+
+config MAINBOARD_VENDOR
+	string
+	default "Itautec"
+
+endif # VENDOR_ITAUTEC

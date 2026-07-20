@@ -1,0 +1,4 @@
+## SPDX-License-Identifier: GPL-2.0-only
+
+config BOARD_ITAUTEC_INFOWAY_ST_4265
+	bool "Infoway ST-4265"

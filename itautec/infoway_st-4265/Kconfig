@@ -1,0 +1,43 @@
+## SPDX-License-Identifier: GPL-2.0-only
+
+if BOARD_ITAUTEC_INFOWAY_ST_4265
+
+config BOARD_SPECIFIC_OPTIONS
+	def_bool y
+	select AZALIA_USE_LEGACY_VERB_TABLE
+	select BOARD_ROMSIZE_KB_8192
+	select SUPERIO_ITE_IT8728F
+	select HAVE_OPTION_TABLE
+    select HAVE_CMOS_DEFAULT
+	select HAVE_ACPI_RESUME
+	select HAVE_ACPI_TABLES
+	select INTEL_INT15
+	select MAINBOARD_HAS_LIBGFXINIT
+	select INTEL_GMA_HAVE_VBT 
+	select NORTHBRIDGE_INTEL_SANDYBRIDGE
+	select SERIRQ_CONTINUOUS_MODE
+	select SOUTHBRIDGE_INTEL_C216
+	select USE_NATIVE_RAMINIT
+	select REALTEK_8168_RESET
+	select MEMORY_MAPPED_TPM
+
+config MAINBOARD_DIR
+	string
+	default "itautec/infoway_st-4265"
+
+config MAINBOARD_PART_NUMBER
+	string
+	default "Infoway ST-4265"
+
+config VGA_BIOS_ID
+	string
+	default "8086,0152"
+
+config DRAM_RESET_GATE_GPIO
+	int
+	default 25
+
+config USBDEBUG_HCD_INDEX
+	int
+	default 2
+endif
